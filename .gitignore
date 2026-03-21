@@ -1,0 +1,4 @@
+# This is an example of gitignore file
+
+.DS_Store
+/access.log
